@@ -1,0 +1,22 @@
+unit,isActive,iconReference,kpiId,updatedAt,category,kpiName,createdAt,description
+score,TRUE,acceleration_icon,acceleration_smoothness,1741344600,driving_behavior,Acceleration Smoothness,1741344600,Evaluates how evenly the driver accelerates without sudden spikes.
+score,TRUE,road_balance_icon,road_balance,1741344600,driving_behavior,Road Balance,1741344600,Measures how well the driver balances highway vs. urban driving.
+score,TRUE,speed_stability_icon,speed_stability,1741344600,driving_behavior,Speed Stability,1741344600,Measures how consistently the driver maintains a safe speed.
+score,TRUE,traffic_exposure_icon,traffic_exposure,1741344600,driving_behavior,Traffic Exposure,1741344600,Measures how often a driver is in heavy traffic.
+score,TRUE,traffic_adaptability_icon,traffic_adaptability,1741344600,driving_behavior,Traffic Adaptability,1741344600,Analyzes how well the driver adjusts to changing traffic conditions.
+score,TRUE,lane_stability_icon,lane_stability,1741344600,driving_behavior,Lane Stability,1741344600,Evaluates unnecessary lane changes and weaving behavior.
+score,TRUE,speed_variability_icon,speed_variability,1741344600,driving_behavior,Speed Variability,1741344600,Measures how stable and predictable the driver’s speed is.
+score,TRUE,cornering_icon,cornering_precision,1741344600,driving_behavior,Cornering Precision,1741344600,Assesses how smoothly the driver takes turns.
+score,TRUE,weather_icon,weather_adaptability,1741344600,driving_behavior,Weather Adaptability,1741344600,Measures driving performance in adverse weather conditions.
+score,TRUE,eco_efficiency_icon,eco_efficiency,1741344600,vehicle_performance,Eco Efficiency,1741344600,Rates how efficiently the driver minimizes fuel/battery consumption.
+score,TRUE,braking_icon,braking_score,1741344600,driving_behavior,Braking Score,1741344600,Measures the intensity and frequency of braking events.
+score,TRUE,driving_consistency_icon,driving_consistency,1741344600,driving_behavior,Driving Consistency,1741344600,Evaluates the regularity of driving patterns over time.
+score,TRUE,trip_efficiency_icon,trip_efficiency,1741344600,driving_behavior,Trip Efficiency,1741344600,Evaluates how often a driver takes unnecessary short trips.
+score,TRUE,idling_icon,idling_efficiency,1741344600,vehicle_performance,Idling Efficiency,1741344600,Rates how well the driver avoids excessive idling.
+score,TRUE,risk_exposure_icon,risk_exposure,1741344600,driving_behavior,Risk Exposure,1741344600,Evaluates how often a driver operates in high-risk conditions.
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,Legend:,Measured scores,,
+,,,,,,KPI can be measured,,
